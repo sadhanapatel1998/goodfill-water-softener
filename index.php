@@ -9,7 +9,6 @@ include('include/data.php');
         <div class="slide pb-0">
             <img src="assets/images/main-slider/banner-1.jpg" alt="Banner 1">
         </div>
-
         <div class="slide">
             <img src="assets/images/main-slider/banner-2.jpg" alt="Banner 2">
         </div>

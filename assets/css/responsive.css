@@ -407,7 +407,7 @@
   }
 
   .page-title {
-    padding: 63px 0px 89px 0px;
+    padding: 55px 0px 50px 0px;
   }
 
   .feature-section.about-page {
@@ -440,7 +440,7 @@
   }
 
   .sec-pad {
-    padding: 70px 0px !important;
+    padding: 50px 0px !important;
   }
 
 
@@ -472,8 +472,9 @@
 
 .main-slider h1,
 .page-title .content-box h1 {
-  font-size: 45px;
-  line-height: 55px;
+        font-size: 38px;
+        line-height: 35px;
+
 }
 
 .sec-title h1 {
